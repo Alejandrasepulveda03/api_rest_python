@@ -1,0 +1,4 @@
+Informe de limpieza de datos meteorológicos
+Registros iniciales: 604
+Registros borrados (duplicados): 32
+Registros finales: 572
